@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1772081942856-e6hpeipm2",
+    "title": "Test Meeting",
+    "transcript": "Action: Follow up with John\nTodo: Send proposal\nAttendees: John, Sarah\nDecision: Launch Monday",
+    "actionItems": [
+      {
+        "id": "1772081942855-v2sbzxx9k",
+        "text": "Follow up with John",
+        "completed": false
+      },
+      {
+        "id": "1772081942855-qfamwrfe8",
+        "text": "Send proposal",
+        "completed": false
+      }
+    ],
+    "decisions": [
+      "Launch Monday"
+    ],
+    "attendees": [
+      "John",
+      "Sarah"
+    ],
+    "topics": [],
+    "timestamp": 1772081942856,
+    "createdAt": "2026-02-26T04:59:02.856Z"
+  }
+]
